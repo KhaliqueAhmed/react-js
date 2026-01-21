@@ -1,0 +1,168 @@
+.hero {
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+              url('https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800');
+  background-size: cover;
+  background-position: center;
+  padding: 4rem 2rem;
+  color: white;
+  text-align: center;
+  border-radius: 12px;
+  margin-bottom: 2rem;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  max-width: 600px;
+  margin-inline: auto;
+}
+
+.order-now-btn {
+  background-color: #ff4d4d;
+  border: none;
+  padding: 0.9rem 2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 50px;
+  cursor: pointer;
+  color: white;
+  transition: 0.3s ease;
+}
+
+.order-now-btn:hover {
+  background-color: #d43c3c;
+}
+@media (max-width: 768px) {
+  .pizzas {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .order-now-btn {
+    font-size: 0.9rem;
+  }
+}
+
+.filter-btn:hover {
+  background: #fae3e3;
+  transform: translateY(-2px);
+}
+
+.pizza-grid {
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.menu-item {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 2rem;
+  box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2);
+  transition: all 0.3s ease;
+}
+
+.menu-item:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 12px 40px rgba(31, 38, 135, 0.3);
+}
+
+.pizza-info h3 {
+  font-size: 1.6rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  color: #fff;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.pizza-info p {
+  color: #e0e0e0;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  min-height: 60px;
+}
+
+.pizza-tags {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.tag {
+  padding: 0.3rem 0.8rem;
+  border-radius: 50px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.tag.vegetarian {
+  background: #27ae60;
+  color: white;
+}
+
+.tag.spicy {
+  background: #e74c3c;
+  color: white;
+}
+
+.pizza-price {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #ffc107;
+  margin: 1rem 0;
+}
+
+.pizza-actions {
+  display: flex;
+  gap: 1rem;
+}
+
+.pizza-actions button {
+  flex: 1;
+  padding: 0.8rem;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.quick-add-btn {
+  background: #fff;
+  color: #333;
+}
+
+.quick-add-btn:hover {
+  background: #f1c40f;
+  color: black;
+  transform: translateY(-2px);
+}
+
+.customize-btn {
+  background: transparent;
+  color: #fff;
+  border: 2px solid #fff;
+}
+
+.customize-btn:hover {
+  background: #3498db;
+  border-color: #3498db;
+  transform: translateY(-2px);
+}

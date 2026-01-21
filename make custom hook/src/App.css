@@ -1,0 +1,12 @@
+.pizza {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+.pizza img {
+  width: 100px;
+}
+.pizza.sold-out {
+  opacity: 0.5;
+}

@@ -1,0 +1,11 @@
+{
+  "users": [
+    {"id":1, "name": "Khalique", "age":22 , "city": "Dadu" },
+    {"id":2, "name": "Mohsin", "age":21 , "city": "Dadu" },
+    {"id":3, "name": "Ali Jan", "age":20 , "city": "Dadu" },
+    {"id":4, "name": "Abid", "age":20 , "city": "Dadu" },
+    {"id":5, "name": "Qadir", "age":22 , "city": "Dadu" }
+
+  ]
+  
+}

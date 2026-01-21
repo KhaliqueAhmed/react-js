@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #54a00f;
+  --font-size-5xl: 10rem;
+  --letter-spacing-wideplus: 0.9rem;
+  --color-span: #c8d6e5;
+  --spacing-default:4rem;
+  --radius-default:10rem;
+}
+
+:root {
+  font-family: Urbanist, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+}

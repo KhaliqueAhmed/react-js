@@ -1,0 +1,34 @@
+{
+  "users": [
+    {
+      "name": "khalique",
+      "age": "77",
+      "city": "dadu",
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "name": "zy",
+      "age": 24,
+      "city": "dadu"
+    },
+    {
+      "name": "khan sahab",
+      "age": 24,
+      "city": "dadu",
+      "id": "3"
+    },
+    {
+      "id": "4",
+      "name": "khe",
+      "age": 24,
+      "city": "dadu"
+    },
+    {
+      "name": "khan",
+      "age": "15",
+      "city": "joohi",
+      "id": "6fbb"
+    }
+  ]
+}
